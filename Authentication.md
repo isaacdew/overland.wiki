@@ -38,4 +38,4 @@ Route::middleware(['auth'])->group(function() {
 });
 ```
 ## How it Works
-Authentication uses a JWT that sent via an HTTP-only secure cookie.
+Authentication uses a JWT that is sent via an HTTP-only secure cookie.
