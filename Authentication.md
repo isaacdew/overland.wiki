@@ -33,7 +33,9 @@ Then protect the routes that need it:
 ```php
 Route::middleware(['auth'])->group(function() {
     Route::get('protected-route', function() {
-        // do stuff!
+        // do stuff as the authenticated user!
     })
 });
 ```
+## How it Works
+Authentication uses a JWT that sent via an HTTP-only secure cookie.
