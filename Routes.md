@@ -5,6 +5,14 @@ Route::get('my-path', function() {
     // route code
 });
 ```
+As shown above, you can use a closure with a route but you can also use a string like so:
+```php
+Route::get('test', 'ExampleController@test');
+```
+Or you can pass in an array with the controller class name and method:
+```php
+Route::get('test', [ExampleController::class, 'test']);
+```
 
 ### Groups
 Routes with the same attributes can be grouped just like Laravel:
