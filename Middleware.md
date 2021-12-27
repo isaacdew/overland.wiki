@@ -4,11 +4,12 @@ Inside the Controllers directory, create a new file with the name following the 
 ```php
 namespace Overland\App\Middleware;
 
+use WP_REST_Request;
 use Overland\Core\Interfaces\Middleware;
 
 class YourMiddleware implements Middleware
 {
-    public function handle($request)
+    public function handle(WP_REST_Request $request)
     {
         // Work your magic here!
     }
