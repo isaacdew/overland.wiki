@@ -8,7 +8,7 @@ use Overland\Core\Interfaces\Middleware;
 
 class YourMiddleware implements Middleware
 {
-    public function handle()
+    public function handle($request)
     {
         // Work your magic here!
     }
