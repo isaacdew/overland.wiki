@@ -50,3 +50,10 @@ Name a route:
 ```php
 Route::get('my-route', 'ExampleController@test')->name('route.index');
 ```
+### Route Params
+You can define route params like so:
+```php
+Route::get('posts/{id}', function($request) {
+    return get_post($request['id']);
+});
+```
