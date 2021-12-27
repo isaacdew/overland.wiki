@@ -50,6 +50,11 @@ Name a route:
 ```php
 Route::get('my-route', 'ExampleController@test')->name('route.index');
 ```
+You can get the full route URL of a named route by calling the `overland_route` helper.
+```php
+overland_route('route.index'); // https://example.com/wp-json/my-plugin/my-route
+```
+
 ### Route Params
 You can define route params like so:
 ```php
@@ -57,3 +62,4 @@ Route::get('posts/{id}', function($request) {
     return get_post($request['id']);
 });
 ```
+
