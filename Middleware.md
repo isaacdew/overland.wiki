@@ -1,5 +1,5 @@
 ### Creating Middleware
-Inside the Controllers directory, create a new file with the name following the psr-4 standard and create a class that extends `Overland\Core\Interfaces\Middleware`. For example, `YourMiddleware.php` might look like this:
+Inside the Controllers directory, create a new file with the name following the psr-4 standard and create a class that extends `Overland\Core\Interfaces\Middleware`. The handle method can accept the current [WP_REST_Request](https://developer.wordpress.org/reference/classes/wp_rest_request/) instance. For example, `YourMiddleware.php` might look like this:
 
 ```php
 namespace Overland\App\Middleware;
