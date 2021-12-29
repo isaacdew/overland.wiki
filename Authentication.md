@@ -34,7 +34,7 @@ Then protect the routes that need it:
 Route::middleware(['auth'])->group(function() {
     Route::get('protected-route', function() {
         // do stuff as the authenticated user!
-    })
+    });
 });
 ```
 ## How it Works
