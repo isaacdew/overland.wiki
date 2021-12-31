@@ -1,3 +1,4 @@
+## Getting Started
 To get setup you'll need to do the following:
 ```
 git git@github.com:isaacdew/overland.git wordpress/wp-contents/plugins/your-plugin
