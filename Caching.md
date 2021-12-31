@@ -51,3 +51,31 @@ Redis driver config options are passed on directly to the `Predis\Client` instan
     ]
 ]
 ```
+## Usage
+```php
+use Overland\Core\Facades\Cache;
+
+// put a value in the cache forever
+Cache::put('key', 'value');
+
+// put a value in the cache temporarily
+Cache::put('key', 'value', DAY_IN_SECONDS);
+
+// get a value from the cache
+Cache::get('key');
+
+// check if key is in cache
+Cache::has('key');
+
+// remove value from cache
+Cache::forget('key');
+```
+Just like Laravel, the cache implementation also has a `remember` method:
+```php
+use Overland\Core\Facades\Cache;
+
+$value = Cache::remember('key', DAY_IN_SECONDS, function() {
+    return expensiveQuery();
+});
+
+```
