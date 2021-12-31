@@ -19,6 +19,17 @@ Then add a `cache` key to your config with the driver specified and any options 
             'host'   => '127.0.0.1',
             'port'   => 6379
         ]
-   ]
+    ]
+]
+```
+## Drivers
+### Transient
+This leverages WordPress' transient cache under the hood and doesn't require any options.
+```php
+'app' => [
+    ...
+    'cache' => [
+        'driver' => 'transient'
+    ]
 ]
 ```
