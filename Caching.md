@@ -33,3 +33,21 @@ This leverages WordPress' transient cache under the hood and doesn't require any
     ]
 ]
 ```
+### Redis
+To use the Redis driver you must first require the [predis composer package](https://packagist.org/packages/predis/predis) in your plugin's root directory: \
+`composer require predis/predis`
+
+Redis driver config options are passed on directly to the `Predis\Client` instance. Config example:
+```php
+'app' => [
+    ...
+    'cache' => [
+        'driver' => 'redis',
+        'options' => [
+            'scheme' => 'tcp',
+            'host'   => '127.0.0.1',
+            'port'   => 6379
+        ]
+    ]
+]
+```
