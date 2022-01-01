@@ -69,6 +69,9 @@ Cache::has('key');
 
 // remove value from cache
 Cache::forget('key');
+
+// flush cache
+Cache::flush();
 ```
 Just like Laravel, the cache implementation also has a `remember` method:
 ```php
