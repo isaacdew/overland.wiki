@@ -51,6 +51,30 @@ Redis driver config options are passed on directly to the `Predis\Client` instan
     ]
 ]
 ```
+### Defining Your Own
+You can define your own cache driver by extending `Overland\Core\Caching\CacheDriver` and referencing your class as the driver.
+
+```php
+use Overland\Core\Caching\CacheDriver;
+
+class MyCacheDriver extends CacheDriver {
+    // Implement interface requirements here
+}
+```
+
+Then in your `config.php`:
+```php
+'app' => [
+    ...
+    'cache' => [
+        'driver' => MyCacheDriver::class,
+        'options' => [
+            // Any options your driver might need
+        ]
+    ]
+]
+```
+
 ## Usage
 ```php
 use Overland\Core\Facades\Cache;
